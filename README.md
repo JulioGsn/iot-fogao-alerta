@@ -49,6 +49,6 @@ mqtt:
       icon: "mdi:stove"
 ```
 
-![Demonstração do Simulador Wokwi](images/wokwi_simulador.png)
+![Demonstração do Simulador Wokwi](images/simulator.png)
 
-![Painel do Home Assistant com o Status do Fogão](images/homeassistant_dashboard.png)
+![Painel do Home Assistant com o Status do Fogão](images/homeassistant.png)
