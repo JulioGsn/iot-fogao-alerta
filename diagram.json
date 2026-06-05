@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "Júlio Gomes",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "ultrassonico", "top": -120, "left": -100, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht", "top": -120, "left": 120, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "esp:GND.2", "ultrassonico:GND", "black", [ "v0" ] ],
+    [ "esp:5V", "ultrassonico:VCC", "red", [ "v0" ] ],
+    [ "esp:D5", "ultrassonico:TRIG", "blue", [ "v0" ] ],
+    [ "esp:D18", "ultrassonico:ECHO", "green", [ "v0" ] ],
+    [ "esp:GND.2", "dht:GND", "black", [ "v0" ] ],
+    [ "esp:3V3", "dht:VCC", "red", [ "v0" ] ],
+    [ "esp:D19", "dht:SDA", "gold", [ "v0" ] ]
+  ],
+  "serialMonitor": {
+    "collapse": false,
+    "convertEol": false,
+    "display": "always",
+    "newline": "lf"
+  }
+}
